@@ -1,0 +1,16 @@
+node_modules/
+dist/
+**/dist/
+*.log
+.DS_Store
+.vscode/
+/.idea/
+npm-debug.log*
+package-lock.json
+.env
+/.cache
+/.nyc_output
+
+# Angular build files
+my-angular-app/dist/
+my-angular-app/node_modules/
